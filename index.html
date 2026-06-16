@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ajeesh K - Aspiring Data Analyst and AI & Data Science Student. View portfolio, skills, projects, and contact information.">
+    <meta name="keywords" content="Ajeesh K, Data Analyst, Data Scientist, Artificial Intelligence, Data Science, Portfolio, Python, Machine Learning">
+    <meta name="author" content="Ajeesh K">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ajeesh K | Data Scientist & Analyst Portfolio">
+    <meta property="og:description" content="Aspiring Data Analyst and AI & Data Science Student specializing in Python, SQL, Power BI, and Machine Learning.">
+    <meta property="og:image" content="assets/profile.png">
+
+    <title>Ajeesh K | Data Scientist & Analyst Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="spinner">
+                <div class="double-bounce1"></div>
+                <div class="double-bounce2"></div>
+            </div>
+            <p class="loader-text">Initializing portfolio...</p>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Glow Blobs -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+                Ajeesh<span class="accent-text">.K</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link active-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-outline">Let's Connect</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <!-- Interactive Node Network Canvas -->
+        <canvas id="particles-canvas"></canvas>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge reveal">
+                    <span class="badge-dot"></span>
+                    Open for Opportunities
+                </div>
+                <h1 class="hero-title reveal">
+                    Hi, I'm <span class="gradient-text">Ajeesh K</span>
+                </h1>
+                <h2 class="hero-subtitle reveal">
+                    <span class="dynamic-txt-box">
+                        I am a <span class="dynamic-txt" id="typing-text"></span><span class="cursor">|</span>
+                    </span>
+                </h2>
+                <p class="hero-tagline reveal">
+                    "Transforming Data into Meaningful Insights"
+                </p>
+                <p class="hero-desc reveal">
+                    Passionate about data analytics, machine learning, and problem-solving. I enjoy turning complex datasets into actionable insights and building intelligent solutions using modern technologies.
+                </p>
+                <div class="hero-ctas reveal">
+                    <a href="#skills" class="btn btn-primary">View Skills <i class="fa-solid fa-arrow-down-long"></i></a>
+                    <a href="tel:+918921983428" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call Me</a>
+                    <a href="https://github.com/ajeeshaju05" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub Profile</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-visual reveal">
+                <div class="hero-card-decorator">
+                    <div class="decorator-glow"></div>
+                    <div class="decorator-circle circle-1"></div>
+                    <div class="decorator-circle circle-2"></div>
+                    <div class="code-editor-mock">
+                        <div class="editor-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="editor-title">insights.py</span>
+                        </div>
+                        <div class="editor-body">
+                            <pre><code><span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">import</span> numpy <span class="keyword">as</span> np
+
+<span class="comment"># Load dataset</span>
+df = pd.read_csv(<span class="string">"real_world_problems.csv"</span>)
+
+<span class="comment"># Extract actionable insights</span>
+insights = df.analyze(insights=<span class="keyword">True</span>)
+
+<span class="keyword">print</span>(f<span class="string">"Success rate: {insights.impact}%"</span>)
+<span class="comment">>>> Success rate: 100%</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about" aria-label="Scroll down to About section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="section-subtitle">Get To Know Me</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-visual-side reveal">
+                    <div class="profile-card-container">
+                        <div class="profile-border-glow"></div>
+                        <div class="profile-card">
+                            <img src="assets/profile.png" alt="Ajeesh K" class="profile-image">
+                            <div class="profile-info-overlay">
+                                <h3>Ajeesh K</h3>
+                                <p>AI & Data Science Student</p>
+                            </div>
+                        </div>
+                        <div class="stats-counter-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">2027</span>
+                                <span class="stat-label">Graduation Year</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Built</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-text-side reveal">
+                    <h3 class="about-heading">Fusing Data Science & Analytics</h3>
+                    <p class="about-paragraph">
+                        I am a Data Analyst and AI & Data Science student with a strong foundation in statistics, programming, and analytical thinking. I have experience working with Python, SQL, Excel, Power BI, and Machine Learning techniques.
+                    </p>
+                    <p class="about-paragraph">
+                        My goal is to leverage data-driven approaches to solve real-world problems and create impactful solutions. I enjoy learning new technologies, analyzing trends, and communicating insights effectively.
+                    </p>
+                    
+                    <div class="about-details-grid">
+                        <div class="detail-card">
+                            <div class="detail-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <h4>Analytical Mindset</h4>
+                            <p>Translating complex numbers into clear, business-driven narratives.</p>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-icon"><i class="fa-solid fa-microchip"></i></div>
+                            <h4>AI & DS Focus</h4>
+                            <p>Developing machine learning algorithms and predictive analytics models.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary about-cta">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="section-subtitle">My Toolbox</span>
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="skills-grid">
+                
+                <!-- Programming & Libraries Card -->
+                <div class="skill-category-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="category-icon-header">
+                        <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming & Libraries</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-val">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Pandas (Data Prep)</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">NumPy (Math Computing)</span>
+                                <span class="skill-val">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Scikit-learn (ML)</span>
+                                <span class="skill-val">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Matplotlib & Seaborn (Viz)</span>
+                                <span class="skill-val">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Keras (Deep Learning)</span>
+                                <span class="skill-val">65%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Expertise Section -->
+                <div class="skill-category-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="category-icon-header">
+                        <div class="category-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Core Expertise</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Data Analytics</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Data Visualization</span>
+                                <span class="skill-val">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Machine Learning</span>
+                                <span class="skill-val">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Predictive Analytics</span>
+                                <span class="skill-val">70%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Stats Card -->
+                <div class="skill-category-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="category-icon-header">
+                        <div class="category-icon"><i class="fa-solid fa-sliders"></i></div>
+                        <h3>Tools & Statistics</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Power BI</span>
+                                <span class="skill-val">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Excel</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Tableau</span>
+                                <span class="skill-val">70%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-heading-small">Statistical Methods</div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Hypothesis Testing</span>
+                                <span class="skill-val">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Descriptive Statistics</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item-progress">
+                            <div class="skill-info">
+                                <span class="skill-name">Regression Analysis</span>
+                                <span class="skill-val">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Platforms & Soft Skills -->
+                <div class="skill-category-card reveal">
+                    <div class="card-glow"></div>
+                    <div class="category-icon-header">
+                        <div class="category-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Platforms & Soft Skills</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-heading-small">Development Platforms</div>
+                        <div class="badge-container">
+                            <span class="skill-badge"><i class="fa-solid fa-terminal"></i> VS Code</span>
+                            <span class="skill-badge"><i class="fa-solid fa-cube"></i> PyCharm</span>
+                            <span class="skill-badge"><i class="fa-solid fa-book-open"></i> Jupyter Notebook</span>
+                        </div>
+                        
+                        <div class="skill-heading-small">Professional & Soft Skills</div>
+                        <div class="badge-container">
+                            <span class="skill-badge soft"><i class="fa-solid fa-magnifying-glass"></i> Research</span>
+                            <span class="skill-badge soft"><i class="fa-solid fa-hourglass-half"></i> Time Management</span>
+                            <span class="skill-badge soft"><i class="fa-solid fa-arrows-spin"></i> Adaptability</span>
+                            <span class="skill-badge soft"><i class="fa-solid fa-comments"></i> Communication</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section-padding">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="section-subtitle">Academic Path</span>
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date-tag">2023 – 2027</div>
+                        <h3 class="timeline-degree">B.Tech in Artificial Intelligence & Data Science</h3>
+                        <h4 class="timeline-institution">JCT College, Coimbatore</h4>
+                        <p class="timeline-details">
+                            Currently pursuing a comprehensive undergraduate curriculum with an emphasis on AI foundations, advanced data modeling, statistics, programming paradigms, and hands-on projects. Actively acquiring key industry competencies in machine learning pipelines, visualization frameworks, and neural networks.
+                        </p>
+                        <div class="timeline-badge-group">
+                            <span class="t-badge">Machine Learning</span>
+                            <span class="t-badge">Data Science</span>
+                            <span class="t-badge">Statistics</span>
+                            <span class="t-badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-title-wrapper reveal">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-grid">
+                
+                <!-- Contact Info Panel -->
+                <div class="contact-info-panel reveal">
+                    <h3 class="contact-panel-title">Let's build something awesome together!</h3>
+                    <p class="contact-panel-desc">
+                        I am always open to discussing data analyst internships, collaboration on AI projects, or data science research opportunities. Drop a message or connect through social links!
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="c-text">
+                                <span>Call Me Directly</span>
+                                <a href="tel:+918921983428">+91 8921983428</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="c-text">
+                                <span>Email Me Directly</span>
+                                <a href="mailto:ajeeshkunjhunni07@gmail.com">ajeeshkunjhunni07@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="c-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div class="c-text">
+                                <span>WhatsApp Me</span>
+                                <a href="https://wa.me/918921983428" target="_blank" rel="noopener noreferrer" id="whatsapp-direct-link">Chat on WhatsApp</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="c-icon"><i class="fa-brands fa-github"></i></div>
+                            <div class="c-text">
+                                <span>Explore My Code</span>
+                                <a href="https://github.com/ajeeshaju05" target="_blank" rel="noopener noreferrer">github.com/ajeeshaju05</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links-wrapper">
+                        <span>Connect with me:</span>
+                        <div class="social-icons">
+                            <a href="mailto:ajeeshkunjhunni07@gmail.com" class="social-icon-btn" aria-label="Send Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                            <a href="https://wa.me/918921983428" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="WhatsApp Chat" id="whatsapp-social-btn">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="https://github.com/ajeeshaju05" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="#" class="social-icon-btn" aria-label="LinkedIn Profile (Placeholder)">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-icon-btn" aria-label="Twitter Profile (Placeholder)">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form Card -->
+                <div class="contact-form-card reveal">
+                    <div class="form-glow"></div>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                                <span class="input-focus-line"></span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                                <span class="input-focus-line"></span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <textarea id="message" name="message" required placeholder=" " rows="5"></textarea>
+                                <label for="message">Your Message</label>
+                                <span class="input-focus-line"></span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                            <span class="btn-text">Send Message <i class="fa-solid fa-paper-plane"></i></span>
+                            <span class="btn-loader-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                        </button>
+                    </form>
+                    
+                    <!-- Form Success Message -->
+                    <div class="form-success-message" id="form-success">
+                        <div class="success-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3>Message Sent!</h3>
+                        <p>Thank you for reaching out, Ajeesh. I will get back to you as soon as possible.</p>
+                        <button class="btn btn-sm btn-outline" id="reset-form-btn">Send Another Message</button>
+                    </div>
+                    <p class="form-footer-note">Feel free to contact me for internships, collaborations, freelance opportunities, and data analytics projects.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Ajeesh K. All Rights Reserved.</p>
+            
+            <div class="footer-contact-info">
+                <a href="tel:+918921983428"><i class="fa-solid fa-phone"></i> +91 8921983428</a>
+                <a href="mailto:ajeeshkunjhunni07@gmail.com"><i class="fa-solid fa-envelope"></i> ajeeshkunjhunni07@gmail.com</a>
+                <a href="https://github.com/ajeeshaju05" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> ajeeshaju05</a>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#hero" class="back-to-top" aria-label="Scroll back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
